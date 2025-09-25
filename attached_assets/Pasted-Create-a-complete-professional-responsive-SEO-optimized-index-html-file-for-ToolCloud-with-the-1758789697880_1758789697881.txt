@@ -1,0 +1,179 @@
+Create a complete professional, responsive, SEO-optimized index.html file for " ToolCloud " with the following features:
+
+─────────────────────────────
+1. SEO & Metadata
+─────────────────────────────
+- Full SEO meta tags: title, description, canonical, robots.
+- Auto-generate 5000+ SEO keywords for better ranking.
+- OpenGraph + Twitter Card integration.
+- Schema.org structured data: WebSite (with SearchAction) + SoftwareApplication.
+- Performance: preload fonts, DNS prefetch, cache-control, defer non-critical JS.
+
+─────────────────────────────
+2. GDPR Consent System
+─────────────────────────────
+- Sticky top cookie banner with neon glow border + blur effect.
+- Buttons: Accept All, Reject All, Manage Preferences.
+- Preferences modal with Essential, Analytics, Advertising cookies.
+- Save preferences in localStorage.
+
+─────────────────────────────
+3. Ads Integration
+─────────────────────────────
+- Google AdSense + Google AdMob integration.
+- Global Ads: 6 ad slots → Header, Sidebar 1, Sidebar 2, Content 1, Content 2, Footer.
+- Mobile only → AdMob banners.
+- Desktop/Tablet → fewer ads.
+- Responsive and full-width ads.
+
+- **Extra Rule: On every individual tool page, show exactly 2 ads → one at the top (before tool content) and one at the bottom (after tool content).**
+
+─────────────────────────────
+4. Authentication System
+─────────────────────────────
+- Login/Signup with Email + Password.
+- Google Login via Firebase.
+- Firebase integration with proper config.
+- After login → show username/profile/logout, hide signup.
+- Client-side validation + error messages.
+
+─────────────────────────────
+5. Responsive Grid System
+─────────────────────────────
+- Tailwind CSS grid system.
+- Mobile/Tablet → 2 columns.
+- Small Desktop → 4 columns.
+- Desktop → 5 columns.
+- Large Desktop → 6 columns.
+- Tool cards: emoji/icon + tool name + description.
+- Hover: glow + scale-up animation.
+
+─────────────────────────────
+6. Navigation System
+─────────────────────────────
+- Desktop/Laptop/PC → **NO navigation bar**.  
+  Only top header with: Logo, About, Contact, Search bar, Date/Time, Login/Signup.
+
+- Mobile/Tablet → **Full navigation bar**.  
+  Hamburger menu with About, Contact, Categories, Login, Signup, Google Login, Date/Time.
+  Drawer menu with blur + glow hover links.
+
+─────────────────────────────
+7. Search & Filters
+─────────────────────────────
+- Real-time search input.
+- Category dropdown filter (with tool counts).
+- Quick filters: All, PDF, Image, Video, Audio, Text, File, Security, Design, Misc.
+- Connected to tools database.
+
+─────────────────────────────
+8. Tools Database
+─────────────────────────────
+- Import completeToolsDatabase.js (384+ tools, 20+ categories).
+- Landing Page → show first 100 tools.
+- After login → unlock all 384+.
+- Each tool card opens a dedicated tool page.
+- **Tool Page Layout:**
+  - Tool Title + Description
+  - Top Ad Slot
+  - Tool Content (iframe or embedded function)
+  - Bottom Ad Slot
+  - Related Tools Section
+
+─────────────────────────────
+9. Category Colors
+─────────────────────────────
+Each category card has neon glow + border:
+- PDF Tools → Red (#ff4444)
+- Image Tools → Green (#44ff44)
+- Video Tools → Blue (#4444ff)
+- Audio Tools → Purple (#ff44ff)
+- YouTube Tools → Orange (#ff8844)
+- Document Tools → Cyan (#44ffff)
+- Web Tools → Yellow (#ffff44)
+- Text Tools → Light Red (#ff8888)
+- Data Tools → Light Green (#88ff88)
+- Security Tools → Indigo (#8888ff)
+- AI/Writing Tools → Magenta (#ff88ff)
+- Design Tools → Amber (#ffaa44)
+- File Tools → Sky Blue (#44aaff)
+- Utilities → Lime (#aaff44)
+- Date/Time Tools → Pink (#ff44aa)
+- Mobile Tools → Teal (#44ffaa)
+- Cloud Tools → Violet (#aa44ff)
+- Developer Tools → Peach (#ffaa88)
+- Social Media Tools → Light Blue (#88aaff)
+- Education Tools → Mint (#aaffaa)
+- Marketing Tools → Light Orange (#ffccaa)
+- Math Tools → Light Sky (#aaccff)
+
+─────────────────────────────
+10. Copy Protection
+─────────────────────────────
+- Disable right-click, copy, paste, text selection.
+- Console warning for devs.
+
+─────────────────────────────
+11. Hero Section
+─────────────────────────────
+- Title: "ToolCloud.in — Your Complete Digital Toolkit".
+- Subtitle: "Access 384+ free tools: PDF, Image, Video, Audio, AI, and more."
+- CTA button: “🚀 Get Started Free All Tools”.
+- Below: Search + Category dropdown.
+- Gradient + glow text for hero.
+
+─────────────────────────────
+12. Stats Section
+─────────────────────────────
+- Counters with glow:
+  - 384+ Tools
+  - 21 Categories
+  - 100% Free
+  - 24/7 Access
+
+─────────────────────────────
+13. Footer Section
+─────────────────────────────
+- Left: Logo + tagline.
+- Center: Social icons (Email, Instagram, Facebook, Twitter,  YouTube).
+- Right: Dynamic year © 2025 ToolCloud.in + Privacy, Terms.
+- Mobile only → AdMob banner under footer.
+
+─────────────────────────────
+14. Glow & Design System
+─────────────────────────────
+- Dark theme default + light theme toggle.
+- Neon glow effects for:
+  - Logo (pulsing red/cyan glow)
+  - Buttons (cyan/purple neon hover)
+  - Tool cards (category-based glow borders + shadows)
+  - Headings + counters (gradient + glow)
+  - Search bar + filter focus states
+- Smooth animations for hover + tap.
+- Professional Inter font.
+
+─────────────────────────────
+15. JavaScript Enhancements
+─────────────────────────────
+- Real-time Date/Time updater.
+- AuthManager with login session handling.
+- Search + category filtering.
+- Mobile menu toggle with glow effect.
+- Global error handler.
+- Tool page loader with ad slots injection.
+
+─────────────────────────────
+Final Deliverable
+─────────────────────────────
+A single index.html file that is:
+✔ Fully responsive  
+✔ SEO optimized  
+✔ GDPR compliant  
+✔ Ads integrated (AdSense + AdMob)  
+✔ Each tool page contains 2 ads (top + bottom)  
+✔ Authentication enabled (Firebase + Google Login)  
+✔ Tools database connected (384+)  
+✔ Category-wise neon glow colors applied  
+✔ Navigation visible only on Mobile/Tablet, hidden on Desktop/Laptop/PC  
+✔ Copy-protected & secure  
+✔ Modern neon-glow design with dark/light theme
